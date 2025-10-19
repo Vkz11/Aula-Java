@@ -1,0 +1,76 @@
+    /*.Reset*/
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.3;
+    background-image: linear-gradient(to bottom right, rgb(115, 77, 141), rgb(100, 89, 201));
+    color: rgb(255, 255, 255);
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+
+.container{
+    box-shadow: 0 0 10px rgb(190, 233, 173);
+    border-radius: 14px;
+    padding: 20px;
+    background-image: linear-gradient(to right, rgb(152, 199, 77) , rgb(184, 134, 231));
+    width: 300px;
+}
+
+h1{
+    padding: 10px;
+}
+input{
+    border-radius: 5px;
+    border: 2px solid greenyellow;
+    line-height: 1.3;
+    font-weight: bold;
+    color: aliceblue;
+    margin: 5px;
+    padding: 3px;
+    background-color: transparent;
+    text-align: center;
+}
+
+input:focus{
+    outline: none;
+    transform: scale(1.03);
+}
+
+input::-webkit-inner-spin-button, input::-webkit-outer-spin-button{
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.paragrafo{
+    word-wrap: break-word;
+    font-size: 12px;
+}
+
+p{
+    font-weight: bold;
+    color: aliceblue;
+    padding: 4px;
+}
+
+button{
+    text-decoration: none;
+    background-image: linear-gradient(to right, rgb(181, 216, 124) , rgb(206, 184, 226));
+    margin: 2px;
+    padding: 3px;
+    font-weight: unset;
+    color: rgb(0, 0, 0);
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover{
+    background-image: linear-gradient(to bottom right, rgb(152, 199, 77), rgb(255, 255, 255));
+}
